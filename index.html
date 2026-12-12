@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Slap — La evolución de MUVA Digital</title>
+    <title>SLAP — Música de todos los géneros</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter & Montserrat for Neo-Brutalist punch -->
@@ -19,16 +19,19 @@
                         display: ['Montserrat', 'sans-serif'],
                     },
                     colors: {
-                        slapYellow: '#FFDE59',
-                        slapPink: '#FF5757',
-                        slapCyan: '#00FFFF',
-                        slapPurple: '#B15EFF',
-                        slapDark: '#121212',
+                        slapYellow: '#F5E642',
+                        slapPink: '#F02D7D',
+                        slapCyan: '#00E5FF',
+                        slapPurple: '#9D4EDD',
+                        slapBg: '#0D1117',
+                        slapCard: '#131822',
                     },
                     boxShadow: {
-                        'brutal': '4px 4px 0px #000000',
-                        'brutal-lg': '8px 8px 0px #000000',
-                        'brutal-sm': '2px 2px 0px #000000',
+                        'brutal-cyan': '4px 4px 0px #00E5FF',
+                        'brutal-pink': '4px 4px 0px #F02D7D',
+                        'brutal-yellow': '4px 4px 0px #F5E642',
+                        'brutal-lg': '8px 8px 0px #00E5FF',
+                        'brutal-sm': '2px 2px 0px #00E5FF',
                     }
                 }
             }
@@ -37,23 +40,37 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #FFFDF9;
-            background-image: radial-gradient(#121212 0.75px, transparent 0.75px);
+            background-color: #0D1117;
+            background-image: radial-gradient(rgba(0, 229, 255, 0.14) 1px, transparent 1px);
             background-size: 24px 24px;
         }
-        .brutal-border {
-            border: 3px solid #000000;
+        .neon-border-gradient {
+            border: 3px solid transparent;
+            background: linear-gradient(#131822, #131822) padding-box,
+                        linear-gradient(135deg, #F5E642 0%, #F02D7D 50%, #00E5FF 100%) border-box;
+        }
+        .neon-border-cyan {
+            border: 3px solid #00E5FF;
+        }
+        .neon-border-pink {
+            border: 3px solid #F02D7D;
+        }
+        .neon-border-yellow {
+            border: 3px solid #F5E642;
+        }
+        .slap-gradient-bar {
+            background: linear-gradient(90deg, #F5E642 0%, #F02D7D 50%, #00E5FF 100%);
         }
         @keyframes pulse-logo {
-            0%, 100% { transform: scale(1) rotate(-2deg); }
-            50% { transform: scale(1.03) rotate(2deg); }
+            0%, 100% { transform: scale(1) rotate(-1.5deg); }
+            50% { transform: scale(1.03) rotate(1.5deg); }
         }
         .animate-logo-custom {
             animation: pulse-logo 3s ease-in-out infinite;
         }
         @keyframes soundWave {
             0% { height: 8px; }
-            50% { height: 35px; }
+            50% { height: 32px; }
             100% { height: 8px; }
         }
         .wave-bar {
@@ -65,21 +82,21 @@
         .wave-bar:nth-child(5) { animation-delay: 0.5s; }
     </style>
 </head>
-<body class="min-h-full flex flex-col text-slapDark selection:bg-slapYellow selection:text-black">
+<body class="min-h-full flex flex-col text-white selection:bg-slapPink selection:text-white">
 
     <!-- Header / Navbar -->
-    <header class="bg-slapYellow brutal-border border-t-0 border-x-0 sticky top-0 z-50 px-4 py-3 shadow-brutal">
+    <header class="bg-slapCard border-b-4 border-slapCyan sticky top-0 z-50 px-4 py-3 shadow-brutal-cyan">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
             <div class="flex items-center gap-3">
-                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBU79vbF-FMw8GOkyNLgq-r5U8j7LAM1NEuV-cRUeQuPgo8A_ThaUA-38F_TrE-90TYJ48QfIkQ4OBk4hHz_WMmZb1uAFFcfQIYlXZH4vw0Corvk5SE5F-3j3j0p2tA2eouUBdNa4Jlgw6lXDeb1L92o9Ne0zwPE-pwCl9fqR4D2gsrgaUUs3n_A7Z1f2S/s1024/Gemini_Generated_Image_vpk9osvpk9osvpk9.jpeg" alt="SLAP Logo" class="h-12 w-12 transform -rotate-2 shadow-brutal-sm brutal-border object-cover bg-black">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBU79vbF-FMw8GOkyNLgq-r5U8j7LAM1NEuV-cRUeQuPgo8A_ThaUA-38F_TrE-90TYJ48QfIkQ4OBk4hHz_WMmZb1uAFFcfQIYlXZH4vw0Corvk5SE5F-3j3j0p2tA2eouUBdNa4Jlgw6lXDeb1L92o9Ne0zwPE-pwCl9fqR4D2gsrgaUUs3n_A7Z1f2S/s1024/Gemini_Generated_Image_vpk9osvpk9osvpk9.jpeg" alt="SLAP Logo" class="h-12 w-12 transform -rotate-2 shadow-brutal-sm neon-border-yellow object-cover bg-black rounded-lg">
                 <div>
-                    <span class="text-xs uppercase tracking-widest font-black bg-white px-2 py-0.5 brutal-border">Evolución MUVA Digital</span>
-                    <h1 class="font-display font-black text-lg leading-none mt-1">Música de todos los géneros</h1>
+                    <span class="text-xs uppercase tracking-widest font-black bg-slapYellow text-black px-2 py-0.5 rounded-sm">SLAP RADIO DIGITAL</span>
+                    <h1 class="font-display font-black text-lg leading-none mt-1.5 text-white">Música de todos los géneros</h1>
                 </div>
             </div>
 
             <div class="flex items-center gap-2">
-                <span class="inline-flex items-center gap-2 bg-slapPink text-white text-xs font-black px-3 py-1.5 brutal-border uppercase tracking-wider animate-pulse">
+                <span class="inline-flex items-center gap-2 bg-slapPink text-white text-xs font-black px-3.5 py-1.5 neon-border-yellow shadow-brutal-yellow uppercase tracking-wider animate-pulse rounded-md">
                     <span class="w-2.5 h-2.5 rounded-full bg-white inline-block"></span>
                     Transmisión en Vivo
                 </span>
@@ -94,70 +111,71 @@
         <div class="lg:col-span-5 flex flex-col gap-8">
 
             <!-- Logo & Brand Identity Card -->
-            <section class="bg-white brutal-border p-6 shadow-brutal relative overflow-hidden bg-gradient-to-br from-white via-yellow-50 to-amber-50">
-                <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-slapYellow rounded-full opacity-30 pointer-events-none blur-2xl"></div>
+            <section class="neon-border-gradient p-6 shadow-brutal-cyan relative overflow-hidden rounded-xl">
+                <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-slapPink rounded-full opacity-20 pointer-events-none blur-2xl"></div>
+                <div class="absolute -left-10 -top-10 w-44 h-44 bg-slapCyan rounded-full opacity-15 pointer-events-none blur-2xl"></div>
 
                 <div class="flex items-center justify-between mb-4">
-                    <span class="bg-black text-slapCyan text-xs font-bold px-2.5 py-1 uppercase tracking-wider brutal-border">Nueva Identidad 2026</span>
-                    <span class="font-mono text-xs font-bold text-gray-500">ID: MUVA-SLAP-V2</span>
+                    <span class="bg-black text-slapCyan text-xs font-bold px-2.5 py-1 uppercase tracking-wider neon-border-cyan rounded">Nueva Identidad 2026</span>
+                    <span class="font-mono text-xs font-bold text-slapYellow">ID: SLAP-2026</span>
                 </div>
 
                 <!-- Animated Logo Box -->
                 <div class="my-6 flex flex-col items-center justify-center">
-                    <div class="animate-logo-custom bg-slapCyan brutal-border p-4 shadow-brutal-lg text-center w-full max-w-xs relative bg-gradient-to-tr from-cyan-300 to-slapCyan">
-                        <div class="absolute -top-3 -left-3 bg-slapPink text-white font-black text-xs px-2 py-0.5 brutal-border uppercase z-10">Nuevo Logo</div>
+                    <div class="animate-logo-custom bg-slapBg neon-border-cyan p-4 shadow-brutal-lg text-center w-full max-w-xs relative rounded-xl">
+                        <div class="absolute -top-3 -left-3 bg-slapPink text-white font-black text-xs px-2.5 py-0.5 neon-border-yellow uppercase z-10 rounded">Señal Oficial</div>
                         <img
                             src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBU79vbF-FMw8GOkyNLgq-r5U8j7LAM1NEuV-cRUeQuPgo8A_ThaUA-38F_TrE-90TYJ48QfIkQ4OBk4hHz_WMmZb1uAFFcfQIYlXZH4vw0Corvk5SE5F-3j3j0p2tA2eouUBdNa4Jlgw6lXDeb1L92o9Ne0zwPE-pwCl9fqR4D2gsrgaUUs3n_A7Z1f2S/s1024/Gemini_Generated_Image_vpk9osvpk9osvpk9.jpeg"
                             alt="Logo oficial de Slap"
-                            class="w-full aspect-square object-cover brutal-border bg-black"
+                            class="w-full aspect-square object-cover border-2 border-slapYellow bg-black rounded-lg"
                         >
-                        <div class="mt-3 bg-black text-white font-mono text-xs font-bold py-1 px-2 tracking-widest uppercase">
-                            MUVA DIGITAL EVOLUTION
+                        <div class="mt-3 slap-gradient-bar text-black font-mono text-xs font-black py-1.5 px-2 tracking-widest uppercase rounded">
+                            MÚSICA DE TODOS LOS GÉNEROS
                         </div>
                     </div>
                 </div>
 
                 <div class="text-center mt-4">
-                    <p class="font-bold text-gray-800 text-sm">"Slap: Música de todos los géneros"</p>
-                    <p class="text-xs text-gray-600 mt-1">El sonido fresco que rompe los esquemas digitales, uniendo ritmos urbanos, pop, electrónica y clásicos en una sola señal.</p>
+                    <p class="font-bold text-slapYellow text-sm">"SLAP — Música de todos los géneros"</p>
+                    <p class="text-xs text-gray-300 mt-1">El sonido fresco que rompe los esquemas digitales, uniendo ritmos urbanos, pop, electrónica y clásicos en una sola señal.</p>
                 </div>
             </section>
 
             <!-- Friday Special Show Countdown Timer -->
-            <section class="bg-slapPurple text-white brutal-border p-6 shadow-brutal relative">
-                <div class="absolute top-3 right-3 bg-black text-slapYellow text-xs font-mono font-bold px-2 py-1 brutal-border uppercase">
+            <section class="bg-slapCard neon-border-pink text-white p-6 shadow-brutal-pink relative rounded-xl">
+                <div class="absolute top-3 right-3 bg-black text-slapYellow text-xs font-mono font-bold px-2.5 py-1 neon-border-yellow uppercase rounded">
                     Viernes 5PM - 9PM
                 </div>
 
                 <div class="flex items-center gap-2 mb-3">
                     <i class="fa-solid fa-calendar-days text-xl text-slapYellow"></i>
-                    <h3 class="font-display font-black text-xl uppercase tracking-wide">Especial de Viernes</h3>
+                    <h3 class="font-display font-black text-xl uppercase tracking-wide text-white">Especial de Viernes</h3>
                 </div>
-                <p class="text-xs text-purple-100 mb-4 font-medium">Cronómetro exclusivo para nuestro bloque estelar en vivo de 5:00 p.m. a 9:00 p.m.</p>
+                <p class="text-xs text-gray-300 mb-4 font-medium">Cronómetro exclusivo para nuestro bloque estelar en vivo de 5:00 p.m. a 9:00 p.m.</p>
 
                 <!-- Timer Display Grid -->
                 <div id="countdown-container" class="grid grid-cols-4 gap-2 text-center mb-4">
-                    <div class="bg-black text-white brutal-border p-2">
+                    <div class="bg-slapBg text-white neon-border-yellow p-2 rounded-lg">
                         <span id="days" class="font-display font-black text-2xl sm:text-3xl text-slapYellow">00</span>
-                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-300">Días</span>
+                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-400">Días</span>
                     </div>
-                    <div class="bg-black text-white brutal-border p-2">
+                    <div class="bg-slapBg text-white neon-border-cyan p-2 rounded-lg">
                         <span id="hours" class="font-display font-black text-2xl sm:text-3xl text-slapCyan">00</span>
-                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-300">Horas</span>
+                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-400">Horas</span>
                     </div>
-                    <div class="bg-black text-white brutal-border p-2">
+                    <div class="bg-slapBg text-white neon-border-pink p-2 rounded-lg">
                         <span id="minutes" class="font-display font-black text-2xl sm:text-3xl text-slapPink">00</span>
-                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-300">Min</span>
+                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-400">Min</span>
                     </div>
-                    <div class="bg-black text-white brutal-border p-2">
+                    <div class="bg-slapBg text-white border-2 border-white p-2 rounded-lg">
                         <span id="seconds" class="font-display font-black text-2xl sm:text-3xl text-white">00</span>
-                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-300">Seg</span>
+                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-400">Seg</span>
                     </div>
                 </div>
 
                 <!-- Show Status Banner -->
-                <div id="show-status-banner" class="bg-white text-black font-black text-xs p-3 brutal-border uppercase text-center tracking-wider flex items-center justify-center gap-2">
-                    <span id="status-dot" class="w-3 h-3 rounded-full bg-gray-400 inline-block"></span>
+                <div id="show-status-banner" class="bg-slapBg text-white font-black text-xs p-3 neon-border-cyan uppercase text-center tracking-wider flex items-center justify-center gap-2 rounded-lg">
+                    <span id="status-dot" class="w-3 h-3 rounded-full bg-slapCyan inline-block"></span>
                     <span id="status-text">Calculando estado del programa...</span>
                 </div>
             </section>
@@ -168,51 +186,51 @@
         <div class="lg:col-span-7 flex flex-col gap-8">
 
             <!-- Station Header description -->
-            <div class="bg-slapCyan brutal-border p-6 shadow-brutal">
-                <h2 class="font-display font-black text-2xl uppercase mb-2">Central de Audio Multicanal</h2>
-                <p class="text-sm font-medium text-gray-900">Selecciona tu señal favorita. Controla el volumen, observa las ondas en tiempo real y disfruta de la más alta fidelidad streaming.</p>
+            <div class="bg-slapCard neon-border-cyan p-6 shadow-brutal-cyan rounded-xl">
+                <h2 class="font-display font-black text-2xl uppercase mb-2 text-slapCyan">Central de Audio Multicanal</h2>
+                <p class="text-sm font-medium text-gray-200">Selecciona tu señal favorita. Controla el volumen, observa las ondas en tiempo real y disfruta de la más alta fidelidad streaming.</p>
             </div>
 
-            <!-- PLAYER 1: SLAP / MUVA Digital (Zeno.fm) -->
-            <div id="player-card-1" class="bg-white brutal-border p-6 shadow-brutal relative transition-all duration-200">
-                <div class="absolute -top-3.5 left-6 bg-slapYellow text-black font-display font-black text-xs px-3 py-1 brutal-border uppercase">
+            <!-- PLAYER 1: SLAP (Zeno.fm) -->
+            <div id="player-card-1" class="neon-border-gradient p-6 shadow-brutal-yellow relative transition-all duration-200 rounded-xl">
+                <div class="absolute -top-3.5 left-6 bg-slapYellow text-black font-display font-black text-xs px-3 py-1 border-2 border-black uppercase rounded">
                     Reproductor Principal ⚡
                 </div>
 
                 <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-2 mb-6">
                     <div>
-                        <h3 class="font-display font-black text-xl sm:text-2xl uppercase tracking-tight">Slap — La Evolución de MUVA Digital</h3>
-                        <p class="text-xs font-bold text-gray-600 mt-0.5">Stream oficial Zeno.fm · Música de todos los géneros</p>
+                        <h3 class="font-display font-black text-xl sm:text-2xl uppercase tracking-tight text-white">SLAP — Música de todos los géneros</h3>
+                        <p class="text-xs font-bold text-slapCyan mt-0.5">Stream oficial Zeno.fm · Señal Digital 24/7</p>
                     </div>
                     <!-- Live Audio Wave Animation -->
-                    <div id="wave-1" class="hidden items-end gap-1 h-8 px-3 py-1 bg-black brutal-border">
-                        <div class="w-1.5 bg-slapYellow wave-bar"></div>
-                        <div class="w-1.5 bg-slapPink wave-bar"></div>
-                        <div class="w-1.5 bg-slapCyan wave-bar"></div>
-                        <div class="w-1.5 bg-white wave-bar"></div>
-                        <div class="w-1.5 bg-slapYellow wave-bar"></div>
+                    <div id="wave-1" class="hidden items-end gap-1 h-9 px-3 py-1.5 bg-slapBg neon-border-cyan rounded">
+                        <div class="w-1.5 bg-slapYellow wave-bar rounded-full"></div>
+                        <div class="w-1.5 bg-slapPink wave-bar rounded-full"></div>
+                        <div class="w-1.5 bg-slapCyan wave-bar rounded-full"></div>
+                        <div class="w-1.5 bg-white wave-bar rounded-full"></div>
+                        <div class="w-1.5 bg-slapYellow wave-bar rounded-full"></div>
                     </div>
                 </div>
 
                 <!-- Player Controls Row -->
-                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t-2 border-black">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t-2 border-gray-800">
                     <div class="flex items-center gap-3 w-full sm:w-auto justify-center">
-                        <button onclick="togglePlay(1)" id="play-btn-1" class="bg-slapYellow hover:bg-yellow-300 text-black font-black px-6 py-3 brutal-border shadow-brutal-sm flex items-center gap-2 uppercase tracking-wider text-sm transition-transform active:translate-x-0.5 active:translate-y-0.5">
+                        <button onclick="togglePlay(1)" id="play-btn-1" class="bg-slapYellow hover:brightness-110 text-black font-black px-6 py-3 border-2 border-black shadow-brutal-pink flex items-center gap-2 uppercase tracking-wider text-sm transition-transform active:translate-x-0.5 active:translate-y-0.5 rounded-lg">
                             <i id="play-icon-1" class="fa-solid fa-play text-base"></i>
                             <span id="play-text-1">Reproducir</span>
                         </button>
-                        <button onclick="stopPlayer(1)" class="bg-gray-200 hover:bg-gray-300 text-black font-black px-4 py-3 brutal-border shadow-brutal-sm uppercase text-sm">
+                        <button onclick="stopPlayer(1)" class="bg-slapBg hover:bg-gray-800 text-white font-black px-4 py-3 neon-border-cyan uppercase text-sm rounded-lg transition-colors">
                             <i class="fa-solid fa-stop"></i>
                         </button>
                     </div>
 
                     <!-- Volume & Status -->
                     <div class="flex items-center gap-4 w-full sm:w-auto justify-center">
-                        <div class="flex items-center gap-2 bg-gray-50 px-3 py-2 brutal-border">
-                            <i class="fa-solid fa-volume-high text-xs font-bold"></i>
-                            <input type="range" min="0" max="1" step="0.05" value="1" onchange="setVolume(1, this.value)" class="w-20 accent-black cursor-pointer">
+                        <div class="flex items-center gap-2 bg-slapBg px-3 py-2 neon-border-yellow rounded-lg">
+                            <i class="fa-solid fa-volume-high text-xs font-bold text-slapYellow"></i>
+                            <input type="range" min="0" max="1" step="0.05" value="1" oninput="setVolume(1, this.value)" class="w-20 accent-slapPink cursor-pointer">
                         </div>
-                        <span id="status-badge-1" class="bg-gray-100 text-gray-700 font-mono text-xs font-bold px-2.5 py-1.5 brutal-border uppercase">
+                        <span id="status-badge-1" class="bg-slapBg text-gray-300 font-mono text-xs font-bold px-2.5 py-1.5 border-2 border-gray-600 uppercase rounded">
                             Detenido
                         </span>
                     </div>
@@ -223,45 +241,45 @@
             </div>
 
             <!-- PLAYER 2: Los 40 Villavicencio -->
-            <div id="player-card-2" class="bg-white brutal-border p-6 shadow-brutal relative transition-all duration-200">
-                <div class="absolute -top-3.5 left-6 bg-slapPink text-white font-display font-black text-xs px-3 py-1 brutal-border uppercase">
+            <div id="player-card-2" class="bg-slapCard neon-border-pink p-6 shadow-brutal-pink relative transition-all duration-200 rounded-xl">
+                <div class="absolute -top-3.5 left-6 bg-slapPink text-white font-display font-black text-xs px-3 py-1 border-2 border-black uppercase rounded">
                     Reproductor Invitado 📻
                 </div>
 
                 <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-2 mb-6">
                     <div>
-                        <h3 class="font-display font-black text-xl sm:text-2xl uppercase tracking-tight">Los 40 Villavicencio</h3>
-                        <p class="text-xs font-bold text-gray-600 mt-0.5">Stream oficial StreamTheWorld · Los éxitos del momento</p>
+                        <h3 class="font-display font-black text-xl sm:text-2xl uppercase tracking-tight text-white">Los 40 Villavicencio</h3>
+                        <p class="text-xs font-bold text-slapPink mt-0.5">Stream oficial StreamTheWorld · Los éxitos del momento</p>
                     </div>
                     <!-- Live Audio Wave Animation -->
-                    <div id="wave-2" class="hidden items-end gap-1 h-8 px-3 py-1 bg-black brutal-border">
-                        <div class="w-1.5 bg-slapPink wave-bar"></div>
-                        <div class="w-1.5 bg-slapYellow wave-bar"></div>
-                        <div class="w-1.5 bg-white wave-bar"></div>
-                        <div class="w-1.5 bg-slapCyan wave-bar"></div>
-                        <div class="w-1.5 bg-slapPink wave-bar"></div>
+                    <div id="wave-2" class="hidden items-end gap-1 h-9 px-3 py-1.5 bg-slapBg neon-border-pink rounded">
+                        <div class="w-1.5 bg-slapPink wave-bar rounded-full"></div>
+                        <div class="w-1.5 bg-slapYellow wave-bar rounded-full"></div>
+                        <div class="w-1.5 bg-white wave-bar rounded-full"></div>
+                        <div class="w-1.5 bg-slapCyan wave-bar rounded-full"></div>
+                        <div class="w-1.5 bg-slapPink wave-bar rounded-full"></div>
                     </div>
                 </div>
 
                 <!-- Player Controls Row -->
-                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t-2 border-black">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t-2 border-gray-800">
                     <div class="flex items-center gap-3 w-full sm:w-auto justify-center">
-                        <button onclick="togglePlay(2)" id="play-btn-2" class="bg-slapPink hover:bg-rose-600 text-white font-black px-6 py-3 brutal-border shadow-brutal-sm flex items-center gap-2 uppercase tracking-wider text-sm transition-transform active:translate-x-0.5 active:translate-y-0.5">
+                        <button onclick="togglePlay(2)" id="play-btn-2" class="bg-slapPink hover:brightness-110 text-white font-black px-6 py-3 border-2 border-black shadow-brutal-cyan flex items-center gap-2 uppercase tracking-wider text-sm transition-transform active:translate-x-0.5 active:translate-y-0.5 rounded-lg">
                             <i id="play-icon-2" class="fa-solid fa-play text-base"></i>
                             <span id="play-text-2">Reproducir</span>
                         </button>
-                        <button onclick="stopPlayer(2)" class="bg-gray-200 hover:bg-gray-300 text-black font-black px-4 py-3 brutal-border shadow-brutal-sm uppercase text-sm">
+                        <button onclick="stopPlayer(2)" class="bg-slapBg hover:bg-gray-800 text-white font-black px-4 py-3 neon-border-pink uppercase text-sm rounded-lg transition-colors">
                             <i class="fa-solid fa-stop"></i>
                         </button>
                     </div>
 
                     <!-- Volume & Status -->
                     <div class="flex items-center gap-4 w-full sm:w-auto justify-center">
-                        <div class="flex items-center gap-2 bg-gray-50 px-3 py-2 brutal-border">
-                            <i class="fa-solid fa-volume-high text-xs font-bold"></i>
-                            <input type="range" min="0" max="1" step="0.05" value="1" onchange="setVolume(2, this.value)" class="w-20 accent-black cursor-pointer">
+                        <div class="flex items-center gap-2 bg-slapBg px-3 py-2 neon-border-cyan rounded-lg">
+                            <i class="fa-solid fa-volume-high text-xs font-bold text-slapCyan"></i>
+                            <input type="range" min="0" max="1" step="0.05" value="1" oninput="setVolume(2, this.value)" class="w-20 accent-slapCyan cursor-pointer">
                         </div>
-                        <span id="status-badge-2" class="bg-gray-100 text-gray-700 font-mono text-xs font-bold px-2.5 py-1.5 brutal-border uppercase">
+                        <span id="status-badge-2" class="bg-slapBg text-gray-300 font-mono text-xs font-bold px-2.5 py-1.5 border-2 border-gray-600 uppercase rounded">
                             Detenido
                         </span>
                     </div>
@@ -272,7 +290,7 @@
             </div>
 
             <!-- Quick Genre Ticker Info -->
-            <div class="bg-black text-white brutal-border p-4 flex flex-wrap items-center justify-around gap-2 text-xs font-mono font-bold uppercase tracking-wider">
+            <div class="bg-slapCard neon-border-gradient p-4 flex flex-wrap items-center justify-around gap-2 text-xs font-mono font-bold uppercase tracking-wider rounded-xl">
                 <span class="text-slapYellow">⚡ Reggaetón & Urbano</span>
                 <span class="text-slapCyan">⚡ Pop & Rock</span>
                 <span class="text-slapPink">⚡ Electrónica</span>
@@ -284,12 +302,12 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-white brutal-border border-b-0 border-x-0 py-6 mt-12 text-center text-xs font-bold uppercase tracking-wider">
+    <footer class="bg-slapCard border-t-4 border-slapPink py-6 mt-12 text-center text-xs font-bold uppercase tracking-wider">
         <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p>© 2026 Slap — La evolución de MUVA Digital. Todos los derechos reservados.</p>
+            <p class="text-gray-200">© 2026 SLAP — Música de todos los géneros. Todos los derechos reservados.</p>
             <div class="flex items-center gap-4">
-                <span class="bg-slapYellow px-2 py-1 brutal-border">Estéreo Digital</span>
-                <span class="bg-slapCyan px-2 py-1 brutal-border">Colombia</span>
+                <span class="bg-slapYellow text-black px-2.5 py-1 rounded font-black">Estéreo Digital</span>
+                <span class="bg-slapCyan text-black px-2.5 py-1 rounded font-black">Colombia</span>
             </div>
         </div>
     </footer>
@@ -317,11 +335,11 @@
                     activePlayerState.currentPlaying = id;
                     playIcon.className = "fa-solid fa-pause text-base";
                     playText.innerText = "Pausar";
-                    statusBadge.className = "bg-slapYellow text-black font-mono text-xs font-bold px-2.5 py-1.5 brutal-border uppercase animate-pulse";
+                    statusBadge.className = "bg-slapYellow text-black font-mono text-xs font-black px-2.5 py-1.5 border-2 border-black uppercase animate-pulse rounded";
                     statusBadge.innerText = "En Vivo 🔴";
                     wave.classList.remove('hidden');
                     wave.classList.add('flex');
-                    card.classList.add('ring-4', 'ring-black');
+                    card.classList.add('ring-4', 'ring-slapCyan');
                 }).catch(err => {
                     console.error("Error al reproducir audio:", err);
                     alertBox("No se pudo iniciar el stream. Verifique su conexión o intente nuevamente.");
@@ -331,11 +349,11 @@
                 activePlayerState.currentPlaying = null;
                 playIcon.className = "fa-solid fa-play text-base";
                 playText.innerText = "Reproducir";
-                statusBadge.className = "bg-gray-100 text-gray-700 font-mono text-xs font-bold px-2.5 py-1.5 brutal-border uppercase";
+                statusBadge.className = "bg-slapBg text-slapYellow font-mono text-xs font-bold px-2.5 py-1.5 neon-border-yellow uppercase rounded";
                 statusBadge.innerText = "Pausado";
                 wave.classList.remove('flex');
                 wave.classList.add('hidden');
-                card.classList.remove('ring-4', 'ring-black');
+                card.classList.remove('ring-4', 'ring-slapCyan');
             }
         }
 
@@ -354,11 +372,11 @@
             }
             playIcon.className = "fa-solid fa-play text-base";
             playText.innerText = "Reproducir";
-            statusBadge.className = "bg-gray-100 text-gray-700 font-mono text-xs font-bold px-2.5 py-1.5 brutal-border uppercase";
+            statusBadge.className = "bg-slapBg text-gray-300 font-mono text-xs font-bold px-2.5 py-1.5 border-2 border-gray-600 uppercase rounded";
             statusBadge.innerText = "Detenido";
             wave.classList.remove('flex');
             wave.classList.add('hidden');
-            card.classList.remove('ring-4', 'ring-black');
+            card.classList.remove('ring-4', 'ring-slapCyan');
         }
 
         function setVolume(id, val) {
@@ -391,7 +409,7 @@
                     document.getElementById('seconds').innerText = "O!";
 
                     const banner = document.getElementById('show-status-banner');
-                    banner.className = "bg-slapYellow text-black font-black text-xs p-3 brutal-border uppercase text-center tracking-wider flex items-center justify-center gap-2 animate-bounce";
+                    banner.className = "bg-slapYellow text-black font-black text-xs p-3 border-2 border-black uppercase text-center tracking-wider flex items-center justify-center gap-2 animate-bounce rounded-lg";
                     document.getElementById('status-dot').className = "w-3 h-3 rounded-full bg-red-600 inline-block animate-ping";
                     document.getElementById('status-text').innerText = "¡PROGRAMA ESPECIAL EN VIVO AHORA MISMO! (Hasta las 9 PM)";
                     return;
@@ -418,8 +436,8 @@
                 document.getElementById('seconds').innerText = String(s).padStart(2, '0');
 
                 const banner = document.getElementById('show-status-banner');
-                banner.className = "bg-white text-black font-black text-xs p-3 brutal-border uppercase text-center tracking-wider flex items-center justify-center gap-2";
-                document.getElementById('status-dot').className = "w-3 h-3 rounded-full bg-green-500 inline-block";
+                banner.className = "bg-slapBg text-white font-black text-xs p-3 neon-border-cyan uppercase text-center tracking-wider flex items-center justify-center gap-2 rounded-lg";
+                document.getElementById('status-dot').className = "w-3 h-3 rounded-full bg-slapCyan inline-block";
                 document.getElementById('status-text').innerText = "Próxima edición: Viernes de 5:00 PM a 9:00 PM";
             }
         }
